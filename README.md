@@ -14,7 +14,8 @@
 ### About Me
 - Active **CTF Player** focusing on **Reverse Engineering** & **Binary Exploitation (Pwn)**.
 - Writing automation scripts, utilities, and analysis helpers in **Go**, **C/C++**, and **Python**.
-- Currently learning **Web Security** and **Bug Bounty** hunting, exploring web vulnerabilities and penetration testing workflows.
+- Exploring **Penetration Testing** methodologies and security assessment workflows.
+- Currently learning **Web Bug Bounty** hunting and web application vulnerabilities.
 - Daily driving **Linux** with isolated containers and custom lab environments.
 
 ---
