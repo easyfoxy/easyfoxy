@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Easy</h1>
+  <h1>Hi, I'm Esya</h1>
   <p><strong>CTF Player | Security & CLI Developer</strong></p>
 
   <p>
@@ -13,7 +13,7 @@
 
 ### About Me
 - Active **CTF Player** focusing on **Reverse Engineering**, **Binary Exploitation (Pwn)**, and **Web Security**.
-- Building lightweight, terminal-centric CLI tools, security automation scripts, and low-level utilities in **Go**, **C/C++**, and **Python**.
+- Building lightweight, terminal-centric CLI tools and security automation scripts in **Go**, **C/C++**, and **Python**.
 - Exploring offensive security, penetration testing workflows, and vulnerability research.
 - Daily driving **Linux** with isolated containers and custom lab environments.
 
