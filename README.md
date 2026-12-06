@@ -28,7 +28,7 @@
 
 **OS, Labs & Environment**
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,fedora,docker,git,neovim,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,neovim,vscode" alt="Tools" />
 </p>
 
 ---
