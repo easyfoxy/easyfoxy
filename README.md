@@ -1,10 +1,10 @@
 <div align="center">
-  <h1>Hi, I'm Easy</h1>
-  <p><strong>CTF Player | Security & CLI Developer</strong></p>
+  <h1>Hi, I'm Esya</h1>
+  <p><strong>Tinkering with Linux, Security & Terminal Tools</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/CTF-RE%20%7C%20Pwn%20%7C%20Web-8A2BE2?style=flat-square" alt="CTF" />
-    <img src="https://img.shields.io/badge/Focus-Systems%20%26%20Offensive%20Security-1f2328?style=flat-square" alt="Focus" />
+    <img src="https://img.shields.io/badge/Focus-RE%20%7C%20Pwn%20%7C%20Web%20Security-8A2BE2?style=flat-square" alt="Focus" />
+    <img src="https://img.shields.io/badge/Code-Go%20%7C%20C%2FC%2B%2B%20%7C%20Python-1f2328?style=flat-square" alt="Code" />
     <img src="https://img.shields.io/badge/OS-Linux%20%7C%20Containers-51A2DA?style=flat-square&logo=linux&logoColor=white" alt="OS" />
   </p>
 </div>
@@ -12,10 +12,9 @@
 ---
 
 ### About Me
-- Active **CTF Player** focusing on **Reverse Engineering**, **Binary Exploitation (Pwn)**, and **Web Security**.
-- Building lightweight, terminal-centric CLI tools and security automation scripts in **Go**, **C/C++**, and **Python**.
-- Exploring offensive security, penetration testing workflows, and vulnerability research.
-- Daily driving **Linux** with isolated containers and custom lab environments.
+- Exploring **Reverse Engineering**, **Binary Exploitation**, and **Web Security** through CTFs and security research.
+- Writing lightweight CLI utilities and automation scripts in **Go**, **C/C++**, and **Python**.
+- Daily driving **Linux** with isolated containers and custom lab setups.
 
 ---
 
