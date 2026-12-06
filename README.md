@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Easy</h1>
-  <p><strong>IT Support & Systems | Security Enthusiast</strong></p>
+  <p><strong>IT Support & Systems | Security & Linux Enthusiast</strong></p>
 
   <p>
     <img src="https://img.shields.io/badge/Role-IT%20Support%20%26%20Operations-2EA043?style=flat-square" alt="Role" />
