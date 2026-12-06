@@ -12,7 +12,7 @@
 ---
 
 ### About Me
-- Active **CTF Player** focusing on **Reverse Engineering**, **Binary Exploitation (Pwn)**, and **Web Security**.
+- Active **CTF Player** focusing on **Reverse Engineering** & **Binary Exploitation (Pwn)**.
 - Writing exploit scripts, proof-of-concepts, and security automation in **Go**, **C/C++**, and **Python**.
 - Exploring offensive security, penetration testing workflows, and vulnerability research.
 - Daily driving **Linux** with isolated containers and custom lab environments.
