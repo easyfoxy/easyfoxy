@@ -3,8 +3,8 @@
   <p><strong>IT Support & Systems | Security & Linux Enthusiast</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Role-IT%20Support%20%26%20Operations-2EA043?style=flat-square" alt="Role" />
-    <img src="https://img.shields.io/badge/Security-RE%20%7C%20Pwn%20%7C%20Web-8A2BE2?style=flat-square" alt="Security" />
+    <img src="https://img.shields.io/badge/Focus-RE%20%7C%20Pwn%20%7C%20Web%20Security-8A2BE2?style=flat-square" alt="Focus" />
+    <img src="https://img.shields.io/badge/Domain-Offensive%20Security-1f2328?style=flat-square" alt="Domain" />
     <img src="https://img.shields.io/badge/Scripting-Go%20%7C%20C%2FC%2B%2B%20%7C%20Python-00ADD8?style=flat-square" alt="Scripting" />
   </p>
 </div>
@@ -12,10 +12,10 @@
 ---
 
 ### About Me
-- Working in **IT Support**, handling system troubleshooting, technical operations, and day-to-day infrastructure maintenance.
 - Active **CTF Player** focusing on **Reverse Engineering**, **Binary Exploitation (Pwn)**, and **Web Security**.
-- Writing automation scripts, utilities, and proof-of-concepts in **Go**, **C/C++**, and **Python**.
-- Exploring offensive security, penetration testing workflows, and isolated lab environments.
+- Writing exploit scripts, proof-of-concepts, and security automation in **Go**, **C/C++**, and **Python**.
+- Exploring offensive security, penetration testing workflows, and vulnerability research.
+- Daily driving **Linux** with isolated containers and custom lab environments.
 
 ---
 
@@ -26,9 +26,9 @@
   <img src="https://skillicons.dev/icons?i=go,c,cpp,python,bash" alt="Languages" />
 </p>
 
-**Environment & Tools**
+**OS, Labs & Environment**
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,neovim,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=linux,fedora,docker,git,neovim,vscode" alt="Tools" />
 </p>
 
 ---
@@ -37,4 +37,5 @@
 
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=easyfoxy&show_icons=true&theme=dracula&hide_border=true" alt="GitHub Stats" />
-  <img height="170em" src="
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=easyfoxy&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
+</div>
